@@ -11,8 +11,8 @@ int main() {
 
   int n;
   cin >> n;
-//   vector<int> array = {1, 2, 3, 4, 5};
 
+  //   vector<int> array = {1, 2, 3, 4, 5};
   vector<int> array1(n);
   for (int i = 0; i < array1.size(); i++) {
     cin >> array1[i];
@@ -20,6 +20,7 @@ int main() {
   for (int x : array1) {
     cout << x << " ";
   }
+  cout << "\n";
   cout << "\n";
 
   return 0;
